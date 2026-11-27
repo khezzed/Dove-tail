@@ -1,0 +1,9 @@
+[project]
+name = "dovetail"
+version = "0.1.0"
+description = "Evidence-Filtered Two-Sided Stable Matching (Applicant-Proposing Gale-Shapley) Intelligent Contract on GenLayer"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests/direct"]
+addopts = "-ra"
