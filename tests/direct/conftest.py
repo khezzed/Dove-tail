@@ -17,7 +17,7 @@ CONTRACT_PATH = ROOT / "contracts" / "dovetail.py"
 FIXTURES_DIR = ROOT / "fixtures" / "dossiers"
 
 PINNED_COMMIT = "a" * 40
-BASE_RAW_URL = f"https://raw.githubusercontent.com/khezzed/Dovetail/{PINNED_COMMIT}/fixtures/dossiers"
+BASE_RAW_URL = f"https://raw.githubusercontent.com/khezzed/Dove-tail/{PINNED_COMMIT}/fixtures/dossiers"
 
 
 class MockAddress:
@@ -90,13 +90,13 @@ class MockVmError:
     message: str
 
 
-class MockContractHandle:
+class MockAccountHandle:
     def __init__(self, addr: MockAddress, sink: list[tuple[str, int]]) -> None:
         self._addr = addr
         self._sink = sink
 
-    def emit_transfer(self, value: int) -> None:
-        self._sink.append((self._addr.as_hex, int(value)))
+    def emit_transfer(self, amount: int) -> None:
+        self._sink.append((self._addr.as_hex, int(amount)))
 
 
 class GenVMHarness:
@@ -108,7 +108,7 @@ class GenVMHarness:
         self.web_routes: dict[str, MockWebResponse | Exception] = {}
         self.llm_handler: typing.Callable[[str], str] = self._default_llm
         self.leader_override: typing.Optional[
-            typing.Callable[[typing.Callable[[], str]], typing.Any]
+            typing.Callable[[typing.Callable[[], typing.Any]], typing.Any]
         ] = None
 
     def set_context(
@@ -135,8 +135,6 @@ class GenVMHarness:
             )
 
     def _default_llm(self, prompt: str) -> str:
-        # Deterministic realistic auditor for offline unit tests:
-        # Extracts host_id, policy, and untrusted dossier text.
         marker_start = "<UNTRUSTED_DOSSIER>\n"
         marker_end = "\n</UNTRUSTED_DOSSIER>"
         s = prompt.find(marker_start)
@@ -158,6 +156,15 @@ class GenVMHarness:
                     "verdict": "INELIGIBLE",
                     "quote": "currently holds vested advisory equity in ProtocolOne Labs",
                     "reason": "Applicant discloses disqualifying advisory equity in ProtocolOne Labs.",
+                }
+            )
+
+        if "Host ID: H1" in prompt and "Kestrel Systems & EVM Security Lab" in dossier:
+            return json.dumps(
+                {
+                    "verdict": "UNCLEAR",
+                    "quote": "",
+                    "reason": "Dossier does not show ZK or formal verification audit experience.",
                 }
             )
 
@@ -199,11 +206,10 @@ class GenVMHarness:
 
 def _install_mock_genlayer(harness: GenVMHarness) -> types.ModuleType:
     mod = types.ModuleType("genlayer")
+    types_mod = types.ModuleType("genlayer.types")
+    storage_mod = types.ModuleType("genlayer.storage")
 
     class _BaseContract:
-        def __init_subclass__(cls, **kwargs: typing.Any) -> None:
-            super().__init_subclass__(**kwargs)
-
         def __new__(cls, *args: typing.Any, **kwargs: typing.Any) -> typing.Any:
             inst = super().__new__(cls)
             for name, ann in getattr(cls, "__annotations__", {}).items():
@@ -226,6 +232,13 @@ def _install_mock_genlayer(harness: GenVMHarness) -> types.ModuleType:
         @property
         def timestamp(self) -> int:
             return harness.timestamp
+
+        @property
+        def raw(self) -> dict[str, str]:
+            iso = datetime.fromtimestamp(
+                harness.timestamp, tz=timezone.utc
+            ).strftime("%Y-%m-%dT%H:%M:%SZ")
+            return {"datetime": iso}
 
     class _PublicWrite:
         def __call__(self, fn: typing.Callable) -> typing.Callable:
@@ -265,50 +278,59 @@ def _install_mock_genlayer(harness: GenVMHarness) -> types.ModuleType:
         UserError = ValueError
 
         @staticmethod
-        def run_nondet_unsafe(
-            leader_fn: typing.Callable[[], str],
+        def run_nondet(
+            leader_fn: typing.Callable[[], typing.Any],
             validator_fn: typing.Callable[[typing.Any], bool],
-        ) -> str:
+        ) -> typing.Any:
             if harness.leader_override is not None:
                 leader_res = harness.leader_override(leader_fn)
             else:
-                leader_res = MockVmReturn(calldata=leader_fn())
+                try:
+                    leader_res = MockVmReturn(calldata=leader_fn())
+                except ValueError as err:
+                    leader_res = MockVmError(message=str(err))
 
             agreed = validator_fn(leader_res)
             if not agreed:
                 raise RuntimeError("ConsensusRejected: validator_fn returned False")
-            if not isinstance(leader_res, MockVmReturn):
-                raise RuntimeError("ConsensusRejected: non-Return leader result")
+            if isinstance(leader_res, MockVmError):
+                raise ValueError(leader_res.message)
             return leader_res.calldata
 
-    class _GlNamespace:
-        Contract = _BaseContract
-        public = _PublicNamespace()
-        nondet = _NondetNamespace()
-        vm = _VmNamespace()
-        message = _MessageProxy()
-
-        @property
-        def message_raw(self) -> dict[str, str]:
-            iso = datetime.fromtimestamp(
-                harness.timestamp, tz=timezone.utc
-            ).strftime("%Y-%m-%dT%H:%M:%SZ")
-            return {"datetime": iso}
-
+    class _ChainNamespace:
         @staticmethod
-        def get_contract_at(addr: MockAddress) -> MockContractHandle:
-            return MockContractHandle(addr, harness.transfers)
+        def Account(addr: MockAddress) -> MockAccountHandle:
+            return MockAccountHandle(addr, harness.transfers)
 
-    gl_instance = _GlNamespace()
-    mod.gl = gl_instance  # type: ignore[attr-defined]
-    mod.u256 = MockU256  # type: ignore[attr-defined]
-    mod.u64 = MockU64  # type: ignore[attr-defined]
-    mod.Address = MockAddress  # type: ignore[attr-defined]
-    mod.TreeMap = MockTreeMap  # type: ignore[attr-defined]
-    mod.DynArray = MockDynArray  # type: ignore[attr-defined]
-    mod.allow_storage = lambda cls: cls  # type: ignore[attr-defined]
+    class _StorageNamespace:
+        allow = staticmethod(lambda cls: cls)
+        TreeMap = MockTreeMap
+        DynArray = MockDynArray
+
+    class _ContractNamespace:
+        Contract = _BaseContract
+
+    mod.Contract = _BaseContract  # type: ignore[attr-defined]
+    mod.contract = _ContractNamespace()  # type: ignore[attr-defined]
+    mod.public = _PublicNamespace()  # type: ignore[attr-defined]
+    mod.nondet = _NondetNamespace()  # type: ignore[attr-defined]
+    mod.vm = _VmNamespace()  # type: ignore[attr-defined]
+    mod.chain = _ChainNamespace()  # type: ignore[attr-defined]
+    mod.storage = _StorageNamespace()  # type: ignore[attr-defined]
+    mod.message = _MessageProxy()  # type: ignore[attr-defined]
+
+    types_mod.u256 = MockU256  # type: ignore[attr-defined]
+    types_mod.u64 = MockU64  # type: ignore[attr-defined]
+    types_mod.Address = MockAddress  # type: ignore[attr-defined]
+    types_mod.__all__ = ["u256", "u64", "Address"]  # type: ignore[attr-defined]
+
+    storage_mod.TreeMap = MockTreeMap  # type: ignore[attr-defined]
+    storage_mod.DynArray = MockDynArray  # type: ignore[attr-defined]
+    storage_mod.allow = _StorageNamespace.allow  # type: ignore[attr-defined]
 
     sys.modules["genlayer"] = mod
+    sys.modules["genlayer.types"] = types_mod
+    sys.modules["genlayer.storage"] = storage_mod
     return mod
 
 

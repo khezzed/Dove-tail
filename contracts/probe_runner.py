@@ -1,23 +1,25 @@
-# { "Depends": "py-genlayer:1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6" }
+# v0.4.0
+# { "Depends": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0" }
 
-from genlayer import *
+import genlayer as gl
+from genlayer.types import *
 
 
-class ProbeRunner(gl.Contract):
-    """Minimal pre-flight probe verifying live StudioNet runner acceptance."""
+class ProbeRunner(gl.contract.Contract):
+    """Minimal pre-flight probe verifying live StudioNet GenVM v0.4.0 runner acceptance."""
 
     counter: u256
     last_tag: str
 
-    def __init__(self, initial_tag: str):
-        self.counter = u256(0)
+    def __init__(self, initial_tag: str) -> None:
+        self.counter = 0
         self.last_tag = initial_tag
 
     @gl.public.write
     def ping(self, tag: str) -> u256:
-        self.counter = u256(int(self.counter) + 1)
+        self.counter = int(self.counter) + 1
         self.last_tag = tag
-        return self.counter
+        return int(self.counter)
 
     @gl.public.view
     def status(self) -> dict:
