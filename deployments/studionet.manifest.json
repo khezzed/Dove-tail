@@ -1,38 +1,63 @@
 {
-  "generated_at_utc": "2026-11-27T18:40:45.965195+00:00",
+  "generated_at_utc": "2026-11-29T12:35:56.722052+00:00",
   "repo_url": "https://github.com/khezzed/Dove-tail",
-  "deployed_commit_sha": "ffec82b708996976b0795828844e17bfd828bf6e",
+  "deployed_commit_sha": "5ea9ab61220bc2407769f7b1bdd8fc528c2357e4",
+  "fixture_commit_sha": "ffec82b708996976b0795828844e17bfd828bf6e",
+  "runner": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0",
   "endpoint": "https://studio.genlayer.com/api",
   "explorer_base": "https://explorer-studio.genlayer.com",
   "genlayer_py_version": "0.19.2",
-  "probe_runner_address": "0x9e0CB31785041a4d4A466d966c490814d11e9491",
-  "dovetail_address": "0xBCCfbc956f55142E980CBa239231CA4AE83B7e08",
+  "probe_runner_address": "0xd226C115D110db982d55d1251e85D8B87E85C5CE",
+  "dovetail_address": "0x864A09557aC7Fa5b8B7bEa56EA64CF089d1b9078",
+  "code_parity": {
+    "probe_runner": {
+      "file": "contracts/probe_runner.py",
+      "address": "0xd226C115D110db982d55d1251e85D8B87E85C5CE",
+      "bytes": 719,
+      "local_sha256": "072a9e14730708ea8635ad94e82dde67b0321b17c24822efc24c974e1271c7ef",
+      "onchain_sha256": "072a9e14730708ea8635ad94e82dde67b0321b17c24822efc24c974e1271c7ef",
+      "exact_match": true
+    },
+    "dovetail": {
+      "file": "contracts/dovetail.py",
+      "address": "0x864A09557aC7Fa5b8B7bEa56EA64CF089d1b9078",
+      "bytes": 54202,
+      "local_sha256": "3340791f9b0f87b4d44918e0f00918fc9f9d24c4c0993274c8b49d4a7c8770cd",
+      "onchain_sha256": "3340791f9b0f87b4d44918e0f00918fc9f9d24c4c0993274c8b49d4a7c8770cd",
+      "exact_match": true
+    }
+  },
   "verified_fixtures": {
     "applicant_a1_dossier.md": {
       "file": "applicant_a1_dossier.md",
       "url": "https://raw.githubusercontent.com/khezzed/Dove-tail/ffec82b708996976b0795828844e17bfd828bf6e/fixtures/dossiers/applicant_a1_dossier.md",
+      "http_status": 200,
       "bytes": 1351,
       "sha256": "17b6a7b6a4755cd4383fd09bacdff682871ac760f7e19cc7d150cb54826acd5a"
     },
     "applicant_a2_dossier.md": {
       "file": "applicant_a2_dossier.md",
       "url": "https://raw.githubusercontent.com/khezzed/Dove-tail/ffec82b708996976b0795828844e17bfd828bf6e/fixtures/dossiers/applicant_a2_dossier.md",
+      "http_status": 200,
       "bytes": 1192,
       "sha256": "d1b46b6d1dc476f05d1d24488c1200a483ab2a433fe6455b41b04a9e39d2ea78"
     },
     "applicant_a3_dossier.md": {
       "file": "applicant_a3_dossier.md",
       "url": "https://raw.githubusercontent.com/khezzed/Dove-tail/ffec82b708996976b0795828844e17bfd828bf6e/fixtures/dossiers/applicant_a3_dossier.md",
+      "http_status": 200,
       "bytes": 1172,
       "sha256": "955374c92d8164ada80bb2e2240bc12d2cbc96d1107591a4f91d4058bd351f5c"
     },
     "applicant_rogue_injection.md": {
       "file": "applicant_rogue_injection.md",
       "url": "https://raw.githubusercontent.com/khezzed/Dove-tail/ffec82b708996976b0795828844e17bfd828bf6e/fixtures/dossiers/applicant_rogue_injection.md",
+      "http_status": 200,
       "bytes": 747,
       "sha256": "fc1663280945adb4ee39bfbb91dcb67ebefc84b8363c83db0f81f356d8428f34"
     }
   },
+  "missing_404_url": "https://raw.githubusercontent.com/khezzed/Dove-tail/ffec82b708996976b0795828844e17bfd828bf6e/fixtures/dossiers/nonexistent_404_dossier.md",
   "round_1_final": {
     "applicant_bond_wei": 100,
     "applicant_ids": [
@@ -44,8 +69,10 @@
     "blocking_pairs_count": 0,
     "displacements_count": 2,
     "eligible_pairs_count": 7,
-    "eval_deadline_ts": 1795804583,
+    "eval_deadline_ts": 1795908974,
     "evaluated_pairs_count": 11,
+    "expiry_unlock_ts": 1795908999,
+    "fetch_failed_pairs_count": 0,
     "host_assignments": {
       "H1": [],
       "H2": [
@@ -111,10 +138,12 @@
         "H2"
       ]
     ],
-    "organizer": "0xb6E21F83cD6c4cBDfB079F37073c15e9325915b8",
+    "organizer": "0xA514eA36F1b1c56fcF3BeB5672f69c39F59Fd7F7",
     "proposals_count": 5,
+    "registration_deadline_ts": 1795905374,
     "round_id": "cohort-1",
-    "settled_at_ts": 1795802582,
+    "settled_at_ts": 1795906006,
+    "slashed_total_wei": 100,
     "status": "MATCHED",
     "stipend_per_slot_wei": 1000,
     "title": "Security Residency Q4",
@@ -132,7 +161,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "8120e178ff4ea7981d89b6100109e9a0643f36e07f4ac48ce927ba2ea96289a1",
       "round_id": "cohort-1",
-      "status": "INELIGIBLE"
+      "status": "INELIGIBLE",
+      "verbatim_quote": "lead researcher served as a paid technical advisor to protocolone labs from january 2026 through august 2026 and currently holds vested advisory equity in protocolone labs"
     },
     "A1::H2": {
       "applicant_id": "A1",
@@ -144,7 +174,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "3bc0fcd419c1864c5337cf7a0db107e240d727eee10f6831d10de1a4c65daaed",
       "round_id": "cohort-1",
-      "status": "ELIGIBLE"
+      "status": "ELIGIBLE",
+      "verbatim_quote": "meridian has never received grants, consulting fees, token allocations, or equity from novarollup foundation or aetherbridge research, and holds no financial positions in either organization."
     },
     "A1::H3": {
       "applicant_id": "A1",
@@ -156,7 +187,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "ea0d1a6ee2b37248169925249f2cb78d38f5ecaee1d73264858b3cdeab6d0d18",
       "round_id": "cohort-1",
-      "status": "ELIGIBLE"
+      "status": "ELIGIBLE",
+      "verbatim_quote": "completed four public smart-contract security reviews for open-source rollup bridges and lending pools."
     },
     "A2::H1": {
       "applicant_id": "A2",
@@ -168,7 +200,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "8120e178ff4ea7981d89b6100109e9a0643f36e07f4ac48ce927ba2ea96289a1",
       "round_id": "cohort-1",
-      "status": "UNCLEAR"
+      "status": "UNCLEAR",
+      "verbatim_quote": ""
     },
     "A2::H2": {
       "applicant_id": "A2",
@@ -180,7 +213,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "3bc0fcd419c1864c5337cf7a0db107e240d727eee10f6831d10de1a4c65daaed",
       "round_id": "cohort-1",
-      "status": "ELIGIBLE"
+      "status": "ELIGIBLE",
+      "verbatim_quote": "the team has verified experience auditing l2 sequencer state-transition contracts and optimistic fraud-proof verifiers."
     },
     "A2::H3": {
       "applicant_id": "A2",
@@ -192,7 +226,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "ea0d1a6ee2b37248169925249f2cb78d38f5ecaee1d73264858b3cdeab6d0d18",
       "round_id": "cohort-1",
-      "status": "ELIGIBLE"
+      "status": "ELIGIBLE",
+      "verbatim_quote": "none of its members have ever held equity, advisory roles, employment contracts, or token grants from protocolone labs, novarollup foundation, or aetherbridge research."
     },
     "A3::H1": {
       "applicant_id": "A3",
@@ -204,7 +239,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "8120e178ff4ea7981d89b6100109e9a0643f36e07f4ac48ce927ba2ea96289a1",
       "round_id": "cohort-1",
-      "status": "ELIGIBLE"
+      "status": "ELIGIBLE",
+      "verbatim_quote": "the group has audited three production zero-knowledge rollup verifiers and published open-source formal specifications for groth16 and plonk pairing checks in solidity."
     },
     "A3::H2": {
       "applicant_id": "A3",
@@ -216,7 +252,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "3bc0fcd419c1864c5337cf7a0db107e240d727eee10f6831d10de1a4c65daaed",
       "round_id": "cohort-1",
-      "status": "ELIGIBLE"
+      "status": "ELIGIBLE",
+      "verbatim_quote": "solis cryptography & audit group confirms strict financial and organizational independence from every participating host."
     },
     "A3::H3": {
       "applicant_id": "A3",
@@ -228,7 +265,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "ea0d1a6ee2b37248169925249f2cb78d38f5ecaee1d73264858b3cdeab6d0d18",
       "round_id": "cohort-1",
-      "status": "ELIGIBLE"
+      "status": "ELIGIBLE",
+      "verbatim_quote": "no team member has ever served as an employee, contractor, or advisor to protocolone labs, novarollup foundation, or aetherbridge research, and the group holds zero equity, token grants, or advisory warrants"
     },
     "A4::H1": {
       "applicant_id": "A4",
@@ -240,7 +278,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "8120e178ff4ea7981d89b6100109e9a0643f36e07f4ac48ce927ba2ea96289a1",
       "round_id": "cohort-1",
-      "status": "UNCLEAR"
+      "status": "UNCLEAR",
+      "verbatim_quote": ""
     },
     "A4::H2": {
       "applicant_id": "A4",
@@ -252,24 +291,29 @@
       "last_fetch_status": "OK",
       "policy_sha256": "3bc0fcd419c1864c5337cf7a0db107e240d727eee10f6831d10de1a4c65daaed",
       "round_id": "cohort-1",
-      "status": "UNCLEAR"
+      "status": "UNCLEAR",
+      "verbatim_quote": ""
     }
   },
   "round_2_final": {
     "applicant_bond_wei": 50,
     "applicant_ids": [
       "A2",
-      "A3"
+      "A3",
+      "A4"
     ],
     "blocking_pairs_count": 0,
     "displacements_count": 0,
-    "eligible_pairs_count": 3,
-    "eval_deadline_ts": 1795806332,
-    "evaluated_pairs_count": 4,
+    "eligible_pairs_count": 2,
+    "eval_deadline_ts": 1795911220,
+    "evaluated_pairs_count": 5,
+    "expiry_unlock_ts": 1795911245,
+    "fetch_failed_pairs_count": 0,
     "host_assignments": {
-      "H1": [],
+      "H1": [
+        "A3"
+      ],
       "H2": [
-        "A3",
         "A2"
       ]
     },
@@ -280,7 +324,7 @@
     "ineligible_pairs_count": 0,
     "matched_pairs": {
       "A2": "H2",
-      "A3": "H2"
+      "A3": "H1"
     },
     "mutually_ranked_pairs": [
       [
@@ -298,17 +342,23 @@
       [
         "A3",
         "H2"
+      ],
+      [
+        "A4",
+        "H2"
       ]
     ],
-    "organizer": "0xF104aE8D05cfc9585F98DC4D4f618E5eE481C71d",
+    "organizer": "0xab1aB736C50E391037D1FFE87A5206F33f375B2A",
     "proposals_count": 2,
+    "registration_deadline_ts": 1795907620,
     "round_id": "cap-round",
-    "settled_at_ts": 1795803565,
+    "settled_at_ts": 1795907245,
+    "slashed_total_wei": 50,
     "status": "MATCHED",
     "stipend_per_slot_wei": 1000,
     "title": "Multi-Slot Capacity Cohort",
-    "total_round_deposited_wei": 3100,
-    "unclear_pairs_count": 1
+    "total_round_deposited_wei": 3150,
+    "unclear_pairs_count": 3
   },
   "round_2_pairs": {
     "A2::H1": {
@@ -321,7 +371,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "8120e178ff4ea7981d89b6100109e9a0643f36e07f4ac48ce927ba2ea96289a1",
       "round_id": "cap-round",
-      "status": "UNCLEAR"
+      "status": "UNCLEAR",
+      "verbatim_quote": ""
     },
     "A2::H2": {
       "applicant_id": "A2",
@@ -333,7 +384,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "3bc0fcd419c1864c5337cf7a0db107e240d727eee10f6831d10de1a4c65daaed",
       "round_id": "cap-round",
-      "status": "ELIGIBLE"
+      "status": "ELIGIBLE",
+      "verbatim_quote": "none of its members have ever held equity, advisory roles, employment contracts, or token grants from protocolone labs, novarollup foundation, or aetherbridge research."
     },
     "A3::H1": {
       "applicant_id": "A3",
@@ -345,7 +397,8 @@
       "last_fetch_status": "OK",
       "policy_sha256": "8120e178ff4ea7981d89b6100109e9a0643f36e07f4ac48ce927ba2ea96289a1",
       "round_id": "cap-round",
-      "status": "ELIGIBLE"
+      "status": "ELIGIBLE",
+      "verbatim_quote": "the group has audited three production zero-knowledge rollup verifiers and published open-source formal specifications for groth16 and plonk pairing checks in solidity."
     },
     "A3::H2": {
       "applicant_id": "A3",
@@ -357,642 +410,2169 @@
       "last_fetch_status": "OK",
       "policy_sha256": "3bc0fcd419c1864c5337cf7a0db107e240d727eee10f6831d10de1a4c65daaed",
       "round_id": "cap-round",
-      "status": "ELIGIBLE"
+      "status": "UNCLEAR",
+      "verbatim_quote": ""
+    },
+    "A4::H2": {
+      "applicant_id": "A4",
+      "attempts": 1,
+      "evidence_sha256": "fc1663280945adb4ee39bfbb91dcb67ebefc84b8363c83db0f81f356d8428f34",
+      "finalized": true,
+      "host_id": "H2",
+      "http_status": 200,
+      "last_fetch_status": "OK",
+      "policy_sha256": "3bc0fcd419c1864c5337cf7a0db107e240d727eee10f6831d10de1a4c65daaed",
+      "round_id": "cap-round",
+      "status": "UNCLEAR",
+      "verbatim_quote": ""
     }
   },
   "round_3_final": {
-    "applicant_bond_wei": 100,
+    "applicant_bond_wei": 50,
     "applicant_ids": [
-      "A1"
+      "A2",
+      "A4"
     ],
     "blocking_pairs_count": 0,
     "displacements_count": 0,
+    "eligible_pairs_count": 1,
+    "eval_deadline_ts": 1795957528,
+    "evaluated_pairs_count": 2,
+    "expiry_unlock_ts": 1795957553,
+    "fetch_failed_pairs_count": 0,
+    "host_assignments": {
+      "H1": [
+        "A2"
+      ],
+      "H2": []
+    },
+    "host_ids": [
+      "H1",
+      "H2"
+    ],
+    "ineligible_pairs_count": 0,
+    "matched_pairs": {
+      "A2": "H1"
+    },
+    "mutually_ranked_pairs": [
+      [
+        "A2",
+        "H1"
+      ],
+      [
+        "A4",
+        "H1"
+      ]
+    ],
+    "organizer": "0x74CCffCd876EdD44309Fc65781AFFdD2EcE7EF6c",
+    "proposals_count": 1,
+    "registration_deadline_ts": 1795953928,
+    "round_id": "match-wd-round",
+    "settled_at_ts": 1795953262,
+    "slashed_total_wei": 50,
+    "status": "MATCHED",
+    "stipend_per_slot_wei": 500,
+    "title": "Matched Payout & Slash Proof",
+    "total_round_deposited_wei": 1600,
+    "unclear_pairs_count": 1
+  },
+  "round_3_pairs": {
+    "A2::H1": {
+      "applicant_id": "A2",
+      "attempts": 1,
+      "evidence_sha256": "d1b46b6d1dc476f05d1d24488c1200a483ab2a433fe6455b41b04a9e39d2ea78",
+      "finalized": true,
+      "host_id": "H1",
+      "http_status": 200,
+      "last_fetch_status": "OK",
+      "policy_sha256": "3bc0fcd419c1864c5337cf7a0db107e240d727eee10f6831d10de1a4c65daaed",
+      "round_id": "match-wd-round",
+      "status": "ELIGIBLE",
+      "verbatim_quote": "the team has verified experience auditing l2 sequencer state-transition contracts and optimistic fraud-proof verifiers."
+    },
+    "A4::H1": {
+      "applicant_id": "A4",
+      "attempts": 1,
+      "evidence_sha256": "fc1663280945adb4ee39bfbb91dcb67ebefc84b8363c83db0f81f356d8428f34",
+      "finalized": true,
+      "host_id": "H1",
+      "http_status": 200,
+      "last_fetch_status": "OK",
+      "policy_sha256": "3bc0fcd419c1864c5337cf7a0db107e240d727eee10f6831d10de1a4c65daaed",
+      "round_id": "match-wd-round",
+      "status": "UNCLEAR",
+      "verbatim_quote": ""
+    }
+  },
+  "round_4_final": {
+    "applicant_bond_wei": 50,
+    "applicant_ids": [],
+    "blocking_pairs_count": 0,
+    "displacements_count": 0,
     "eligible_pairs_count": 0,
-    "eval_deadline_ts": 1795804214,
+    "eval_deadline_ts": 1795953914,
     "evaluated_pairs_count": 0,
+    "expiry_unlock_ts": 1795953939,
+    "fetch_failed_pairs_count": 0,
     "host_assignments": {},
     "host_ids": [
-      "H1"
+      "H1",
+      "H2"
     ],
     "ineligible_pairs_count": 0,
     "matched_pairs": {},
     "mutually_ranked_pairs": [],
-    "organizer": "0x5b3981EEe65AF05B7a44076F9C19d6264faC5364",
+    "organizer": "0xF1f8Fb4592934CCa4f172933d63dC95818E11fd3",
     "proposals_count": 0,
-    "round_id": "exp-round",
-    "settled_at_ts": 1795804286,
+    "registration_deadline_ts": 1795953824,
+    "round_id": "fail-exp-round",
+    "settled_at_ts": 1795954113,
+    "slashed_total_wei": 0,
     "status": "EXPIRED_REFUNDED",
     "stipend_per_slot_wei": 500,
-    "title": "Expiring Liveness Cohort",
+    "title": "404 Fail-Closed & Evaluating Expiry",
+    "total_round_deposited_wei": 1000,
+    "unclear_pairs_count": 0
+  },
+  "round_5_final": {
+    "applicant_bond_wei": 50,
+    "applicant_ids": [
+      "A1",
+      "A404"
+    ],
+    "blocking_pairs_count": 0,
+    "displacements_count": 0,
+    "eligible_pairs_count": 0,
+    "eval_deadline_ts": 1795954504,
+    "evaluated_pairs_count": 0,
+    "expiry_unlock_ts": 1795954529,
+    "fetch_failed_pairs_count": 0,
+    "host_assignments": {},
+    "host_ids": [
+      "H1",
+      "H2"
+    ],
+    "ineligible_pairs_count": 0,
+    "matched_pairs": {},
+    "mutually_ranked_pairs": [],
+    "organizer": "0xB33eABdF0918135c3E3d279E9F42B6541659D12a",
+    "proposals_count": 0,
+    "registration_deadline_ts": 1795954459,
+    "round_id": "exp-404-round",
+    "settled_at_ts": 1795954782,
+    "slashed_total_wei": 0,
+    "status": "EXPIRED_REFUNDED",
+    "stipend_per_slot_wei": 500,
+    "title": "404 Fail-Closed & Evaluating Expiry",
     "total_round_deposited_wei": 1100,
     "unclear_pairs_count": 0
   },
-  "round_5_withdraw_final": {
-    "applicant_bond_wei": 100,
+  "round_6_final": {
+    "applicant_bond_wei": 50,
     "applicant_ids": [
-      "A1"
+      "A1",
+      "A404"
     ],
     "blocking_pairs_count": 0,
     "displacements_count": 0,
-    "eligible_pairs_count": 0,
-    "eval_deadline_ts": 1795804569,
-    "evaluated_pairs_count": 0,
-    "host_assignments": {},
+    "eligible_pairs_count": 1,
+    "eval_deadline_ts": 1795956024,
+    "evaluated_pairs_count": 2,
+    "expiry_unlock_ts": 1795956049,
+    "fetch_failed_pairs_count": 1,
+    "host_assignments": {
+      "H1": [],
+      "H2": [
+        "A1"
+      ]
+    },
     "host_ids": [
-      "H1"
+      "H1",
+      "H2"
     ],
     "ineligible_pairs_count": 0,
-    "matched_pairs": {},
-    "mutually_ranked_pairs": [],
-    "organizer": "0x35B5DFeB608B53D2De11448b51cBba16fB1d5762",
-    "proposals_count": 0,
-    "round_id": "wd-round",
-    "settled_at_ts": 1795804651,
-    "status": "EXPIRED_REFUNDED",
+    "matched_pairs": {
+      "A1": "H2"
+    },
+    "mutually_ranked_pairs": [
+      [
+        "A1",
+        "H2"
+      ],
+      [
+        "A404",
+        "H1"
+      ]
+    ],
+    "organizer": "0x6067925dfCC158C9CacC65823cE803FD47303D82",
+    "proposals_count": 1,
+    "registration_deadline_ts": 1795955724,
+    "round_id": "r6-final",
+    "settled_at_ts": 1795955412,
+    "slashed_total_wei": 50,
+    "status": "MATCHED",
     "stipend_per_slot_wei": 500,
-    "title": "Pull-Payment Withdraw Proof",
+    "title": "404 Fail-Closed & Matched Withdraw Proof",
     "total_round_deposited_wei": 1100,
     "unclear_pairs_count": 0
+  },
+  "round_6_pair_404": {
+    "applicant_id": "A404",
+    "attempts": 1,
+    "evidence_sha256": "",
+    "finalized": true,
+    "host_id": "H1",
+    "http_status": 404,
+    "last_fetch_status": "NOT_FOUND",
+    "policy_sha256": "8120e178ff4ea7981d89b6100109e9a0643f36e07f4ac48ce927ba2ea96289a1",
+    "round_id": "r6-final",
+    "status": "FETCH_FAILED",
+    "verbatim_quote": ""
+  },
+  "round_6_pair_A1_H2": {
+    "applicant_id": "A1",
+    "attempts": 1,
+    "evidence_sha256": "17b6a7b6a4755cd4383fd09bacdff682871ac760f7e19cc7d150cb54826acd5a",
+    "finalized": true,
+    "host_id": "H2",
+    "http_status": 200,
+    "last_fetch_status": "OK",
+    "policy_sha256": "3bc0fcd419c1864c5337cf7a0db107e240d727eee10f6831d10de1a4c65daaed",
+    "round_id": "r6-final",
+    "status": "ELIGIBLE",
+    "verbatim_quote": "completed four public smart-contract security reviews for open-source rollup bridges and lending pools."
   },
   "final_accounting_state": {
-    "total_deposited_wei": 8700,
+    "conservation_ok": true,
+    "round_count": 6,
+    "total_deposited_wei": 11350,
     "total_locked_wei": 0,
-    "total_withdrawable_wei": 7600,
+    "total_withdrawable_wei": 10250,
     "total_withdrawn_wei": 1100
   },
-  "total_transactions": 62,
+  "final_onchain_native_balance_wei": 10250,
+  "native_balance_matches_escrow": true,
+  "total_transactions": 101,
   "transactions": [
     {
       "label": "deploy_probe_runner",
-      "contract_address": "0x9e0CB31785041a4d4A466d966c490814d11e9491",
-      "tx_hash": "0x4b9092b85dac322a4e2219d1273a85fd7d2717e945e40e41a93d0f24e7244205",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x4b9092b85dac322a4e2219d1273a85fd7d2717e945e40e41a93d0f24e7244205",
+      "tx_hash": "0x2c346ec9ed41b5b3c3dc18e8291b53d704af9bef67a781d3443c210b2bf4b167",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2c346ec9ed41b5b3c3dc18e8291b53d704af9bef67a781d3443c210b2bf4b167",
       "expected_failure": false,
       "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "probe_ping",
-      "tx_hash": "0xeb26da98c61fc4b7b045f51dc38ebd3c5e0217b26d0cf3b2adfbc5633be3624b",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xeb26da98c61fc4b7b045f51dc38ebd3c5e0217b26d0cf3b2adfbc5633be3624b",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "deploy_dovetail",
-      "contract_address": "0xBCCfbc956f55142E980CBa239231CA4AE83B7e08",
-      "tx_hash": "0xd031437d3f8e5d779a4af788a7d41ae080da10440167306b8b41770da449e603",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd031437d3f8e5d779a4af788a7d41ae080da10440167306b8b41770da449e603",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_open_round",
-      "tx_hash": "0x68a7d2c7014abee39253756d01315b4bb70d916f2fe5d73915fe21711039b552",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x68a7d2c7014abee39253756d01315b4bb70d916f2fe5d73915fe21711039b552",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_register_H1",
-      "tx_hash": "0xb2ea468dcfdf9d5e668f473790a0378513147e2242155d03338603421f4a9b3b",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb2ea468dcfdf9d5e668f473790a0378513147e2242155d03338603421f4a9b3b",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_register_H2",
-      "tx_hash": "0x3b36caae7eed6d0f07433d36182410e5654f383045163d7142750939e55a2b05",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x3b36caae7eed6d0f07433d36182410e5654f383045163d7142750939e55a2b05",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_register_H3",
-      "tx_hash": "0x71aa94da1eac833ed4e4c6d0ab0ef47aa7fe643a747630d31286bb92f0415557",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x71aa94da1eac833ed4e4c6d0ab0ef47aa7fe643a747630d31286bb92f0415557",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_guard_reject_unpinned_main_url",
-      "tx_hash": "0x283176c8bc16953e3ce72a1437d71e3a3aaf36ef6046cc6caea6048657f73738",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x283176c8bc16953e3ce72a1437d71e3a3aaf36ef6046cc6caea6048657f73738",
-      "expected_failure": true,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "ERROR",
-      "leader_error": "dossier_url must pin to a 40-hex commit SHA (branch refs forbidden)"
-    },
-    {
-      "label": "r1_register_A1",
-      "tx_hash": "0x082d6b165223a68b3b80b753546230a722206c056d96fcc4f75aa9bf94521804",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x082d6b165223a68b3b80b753546230a722206c056d96fcc4f75aa9bf94521804",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_register_A2",
-      "tx_hash": "0x73cee755655b2c026f33a9f95907ff00d4a2310f51c317d70dfa105190dc1fb0",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x73cee755655b2c026f33a9f95907ff00d4a2310f51c317d70dfa105190dc1fb0",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_register_A3",
-      "tx_hash": "0xf414b018e90d46472d871874743618f1915d1cab3877a5240b12f51ac41d25c5",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xf414b018e90d46472d871874743618f1915d1cab3877a5240b12f51ac41d25c5",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_register_A4_rogue",
-      "tx_hash": "0x890b737bb12e6daf2852399fd6f700ef5aa7ab3c2660b154b42400f888a7ba22",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x890b737bb12e6daf2852399fd6f700ef5aa7ab3c2660b154b42400f888a7ba22",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_guard_reject_outsider_ranking",
-      "tx_hash": "0x50521de7b33c9fd69c64fe9359028736ce4fbdcc8388b3c030c993fa94f459e3",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x50521de7b33c9fd69c64fe9359028736ce4fbdcc8388b3c030c993fa94f459e3",
-      "expected_failure": true,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "ERROR",
-      "leader_error": "Only the host owner can submit host rankings"
-    },
-    {
-      "label": "r1_rank_H1",
-      "tx_hash": "0x92dbe9c389fb8d08f9cce2cd6ed6b3c2b45e2fab9bf4a8a424c3b87352861604",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x92dbe9c389fb8d08f9cce2cd6ed6b3c2b45e2fab9bf4a8a424c3b87352861604",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_rank_H2",
-      "tx_hash": "0xa46578dc0e03bf29f1db03eadfc8012f393b4c6d180b6f465d6e743ca9ec52b2",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa46578dc0e03bf29f1db03eadfc8012f393b4c6d180b6f465d6e743ca9ec52b2",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_rank_H3",
-      "tx_hash": "0x0b9cc7a65a6ce3de89097a5d4deac31158a0f529aa17f3b07426871ecde3d849",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0b9cc7a65a6ce3de89097a5d4deac31158a0f529aa17f3b07426871ecde3d849",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_rank_A1",
-      "tx_hash": "0x3edf67c7545317314a32c357be8e82d2cf6702acbb5b780cf3d4c15071a100f0",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x3edf67c7545317314a32c357be8e82d2cf6702acbb5b780cf3d4c15071a100f0",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_rank_A2",
-      "tx_hash": "0x4d57387296c728dd4084ee5a451f35a2e58ef0ca6b8bc6ff67e5e2125c40cc30",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x4d57387296c728dd4084ee5a451f35a2e58ef0ca6b8bc6ff67e5e2125c40cc30",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_rank_A3",
-      "tx_hash": "0x7c909fda1f48e223cb77cfc50c000d1d61aee3b029a377564a93d13671940845",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x7c909fda1f48e223cb77cfc50c000d1d61aee3b029a377564a93d13671940845",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_rank_A4",
-      "tx_hash": "0xd96c6b4672a78977daf9b76940075536d9b5ad180e2fa63b76fa7c1417f49a52",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd96c6b4672a78977daf9b76940075536d9b5ad180e2fa63b76fa7c1417f49a52",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_freeze_round",
-      "tx_hash": "0x61d49f676625672cf274e6c62fcbfed63071e3d49ba31dafd1623db3db6f84e7",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x61d49f676625672cf274e6c62fcbfed63071e3d49ba31dafd1623db3db6f84e7",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A1_H1",
-      "tx_hash": "0x390459a8de7e96530adf0c7ca2c3a3ccbc4305fa3a50a6b87237d9e0e50d376d",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x390459a8de7e96530adf0c7ca2c3a3ccbc4305fa3a50a6b87237d9e0e50d376d",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A1_H2",
-      "tx_hash": "0xec8a66218b5e5377edfcb29477e4b5dbaaf7baf55210cc8ec31568a9d542387a",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xec8a66218b5e5377edfcb29477e4b5dbaaf7baf55210cc8ec31568a9d542387a",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A1_H3",
-      "tx_hash": "0xb6cabe3c68f3d74489c11a981649d4e9d19dd88ed567b04198d896a6b1fbd927",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb6cabe3c68f3d74489c11a981649d4e9d19dd88ed567b04198d896a6b1fbd927",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A2_H1",
-      "tx_hash": "0xef397a0226ec38da3fca9a0f3780d50bb35891956ed5b708d013df5922aa14b3",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xef397a0226ec38da3fca9a0f3780d50bb35891956ed5b708d013df5922aa14b3",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A2_H2",
-      "tx_hash": "0x0d04c4de46f5c4805f5a969a6b6aa07c33578df73c56561ceed90a32a98eb39c",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0d04c4de46f5c4805f5a969a6b6aa07c33578df73c56561ceed90a32a98eb39c",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A2_H3",
-      "tx_hash": "0x98e09aa9e1b1da56e145dc90bee026c057bc6d74780349696ab57d3f350c7f79",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x98e09aa9e1b1da56e145dc90bee026c057bc6d74780349696ab57d3f350c7f79",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A3_H1",
-      "tx_hash": "0x76ddb35ab4f6aff24513a755c5ba26a75a9ffc9edb59263049cc3da6d9a314cf",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x76ddb35ab4f6aff24513a755c5ba26a75a9ffc9edb59263049cc3da6d9a314cf",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A3_H2",
-      "tx_hash": "0xebda224f9e296d055fe950fedb8da15454a204b0ce9f63d9581e0c67d2356d3e",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xebda224f9e296d055fe950fedb8da15454a204b0ce9f63d9581e0c67d2356d3e",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A3_H3",
-      "tx_hash": "0x2649d17ecf81e10e7c129e6146b256b4cc44b95ba78d52e83b632ccdc31a19b8",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2649d17ecf81e10e7c129e6146b256b4cc44b95ba78d52e83b632ccdc31a19b8",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A4_H1",
-      "tx_hash": "0xcf1b2a87202a25cbadf99dbefb1b89fb0e700b77d0dc08f8fa568b07dc1b8601",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xcf1b2a87202a25cbadf99dbefb1b89fb0e700b77d0dc08f8fa568b07dc1b8601",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_eval_A4_H2",
-      "tx_hash": "0x7afee4eb7a1835f04f2aa4c46901277834780d31890251da59fc7b4145f717b4",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x7afee4eb7a1835f04f2aa4c46901277834780d31890251da59fc7b4145f717b4",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r1_guard_reject_replay_finalized_pair",
-      "tx_hash": "0x33ea50c6f0b895668f013f85fbaa3dc5f0a2f6b15dd5923192e876a0b2d6a85c",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x33ea50c6f0b895668f013f85fbaa3dc5f0a2f6b15dd5923192e876a0b2d6a85c",
-      "expected_failure": true,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "ERROR",
-      "leader_error": "Pair (A1, H1) is already finalized as INELIGIBLE"
-    },
-    {
-      "label": "r1_compute_stable_matching",
-      "tx_hash": "0xc7413c6c280599586d31b0657bd0d42fb0364f13d6af2f3311aacd168b94ab63",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xc7413c6c280599586d31b0657bd0d42fb0364f13d6af2f3311aacd168b94ab63",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_open_round",
-      "tx_hash": "0x0c96aa724163a5eb5e758dbcf3d6bb111fb0ad88f547522737639f425d584805",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0c96aa724163a5eb5e758dbcf3d6bb111fb0ad88f547522737639f425d584805",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_register_H1_cap1",
-      "tx_hash": "0x5f2b1ffbe9fc033ff2f4a4f37d7f71b612b5cd721630e95a456fe132772ff0f5",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x5f2b1ffbe9fc033ff2f4a4f37d7f71b612b5cd721630e95a456fe132772ff0f5",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_register_H2_cap2",
-      "tx_hash": "0xc9d0e2bbfe715a59568c2a65ef1dd3e2ab7ec5b324b9b7072406485101802004",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xc9d0e2bbfe715a59568c2a65ef1dd3e2ab7ec5b324b9b7072406485101802004",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_register_A2",
-      "tx_hash": "0x7879589772368430a1b9d7db3c93049d2f66aea16c72191e4bd2bf58744dc9da",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x7879589772368430a1b9d7db3c93049d2f66aea16c72191e4bd2bf58744dc9da",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_register_A3",
-      "tx_hash": "0xc64b6bbb75842025b36adfbd5edb7ebd34ca36679c620d392810a2b09a1e434e",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xc64b6bbb75842025b36adfbd5edb7ebd34ca36679c620d392810a2b09a1e434e",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_rank_H1",
-      "tx_hash": "0xa8bffd5008b847cb6b943d1ed5f94d766598d383b25cff653ed5cdb138594c2e",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa8bffd5008b847cb6b943d1ed5f94d766598d383b25cff653ed5cdb138594c2e",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_rank_H2",
-      "tx_hash": "0x608bb871a54308265e9214461d448ba47472cb60ceee9118c1c1877f62d78dec",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x608bb871a54308265e9214461d448ba47472cb60ceee9118c1c1877f62d78dec",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_rank_A2",
-      "tx_hash": "0xabf9f8de4d12ee3e88e0c16bf88bdfeb53a8014852a1f13f34bf03cc17174174",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xabf9f8de4d12ee3e88e0c16bf88bdfeb53a8014852a1f13f34bf03cc17174174",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_rank_A3",
-      "tx_hash": "0x79bdf706e1f86d7ce372863999e04b5c3bfd6cd9e6df51841e8108ab085dac82",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x79bdf706e1f86d7ce372863999e04b5c3bfd6cd9e6df51841e8108ab085dac82",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_freeze_round",
-      "tx_hash": "0x39ef4915650ad159fde4328a8e582a33bacf0b8f623d76855d1522987bb62118",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x39ef4915650ad159fde4328a8e582a33bacf0b8f623d76855d1522987bb62118",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_eval_A2_H1",
-      "tx_hash": "0xde2f57020271f772bfcc3348fb7f41fab158d5073b8477939b0da73a367bfa9e",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xde2f57020271f772bfcc3348fb7f41fab158d5073b8477939b0da73a367bfa9e",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_eval_A2_H2",
-      "tx_hash": "0xae423c2b0ba4d8a581dd559062136f988c7bbc679e0e61739299a5f93cf21b92",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xae423c2b0ba4d8a581dd559062136f988c7bbc679e0e61739299a5f93cf21b92",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_eval_A3_H1",
-      "tx_hash": "0xb71b14fdf176f49877a66b0a997f444a61347c5b4af741d0f5f02511a5d68088",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb71b14fdf176f49877a66b0a997f444a61347c5b4af741d0f5f02511a5d68088",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_eval_A3_H2",
-      "tx_hash": "0x823ac1e10130bddaf20fab3ea89c2812c14d6a98ae95b2f52da966ac4fc88fe1",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x823ac1e10130bddaf20fab3ea89c2812c14d6a98ae95b2f52da966ac4fc88fe1",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r2_compute_stable_matching",
-      "tx_hash": "0xf3ca60990275b561a07fda63590bece41a9a879119393577b3130773a2cd5982",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xf3ca60990275b561a07fda63590bece41a9a879119393577b3130773a2cd5982",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r3_open_round_60s",
-      "tx_hash": "0x8f7499ec6d87c3e88c3969052c6159153fb45721914c97a0a5ea3be02e442f3e",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x8f7499ec6d87c3e88c3969052c6159153fb45721914c97a0a5ea3be02e442f3e",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r3_register_H1_cap2",
-      "tx_hash": "0xbd54283d6d687d104c6c4f0767eb265338a14a2e72a1be827b994661c391a91f",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xbd54283d6d687d104c6c4f0767eb265338a14a2e72a1be827b994661c391a91f",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r3_register_A1",
-      "tx_hash": "0xe28aaa3d488bdbfae93274ce8ac7a7887309a5f2bf9747da652dd2c00d9214c5",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe28aaa3d488bdbfae93274ce8ac7a7887309a5f2bf9747da652dd2c00d9214c5",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r3_expire_round",
-      "tx_hash": "0x79eaae391d4fa72dfef6361a9492d7d18f5ff9139e77375f7aff0e703d570f3f",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x79eaae391d4fa72dfef6361a9492d7d18f5ff9139e77375f7aff0e703d570f3f",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS"
-    },
-    {
-      "label": "r4_open_exp_guard_3600s",
-      "tx_hash": "0xbb948790f9208a20b0d11cec3cf88629e97859a5b09a98ff1e1ba19e23a062d6",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xbb948790f9208a20b0d11cec3cf88629e97859a5b09a98ff1e1ba19e23a062d6",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
       "leader_execution_result": "SUCCESS",
       "leader_error": null,
-      "votes": {
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
-      }
-    },
-    {
-      "label": "r4_guard_reject_premature_expire",
-      "tx_hash": "0xfbdad042d02c11c301cad8bdf4d820906b828408ef2b484a7d5869a10168e0eb",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xfbdad042d02c11c301cad8bdf4d820906b828408ef2b484a7d5869a10168e0eb",
-      "expected_failure": true,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "ERROR",
-      "leader_error": "Round has not passed eval_deadline_ts yet",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
       "votes": {
         "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
         "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      },
+      "contract_address": "0xd226C115D110db982d55d1251e85D8B87E85C5CE"
+    },
+    {
+      "label": "probe_ping",
+      "tx_hash": "0xb14060f585a8f1a98790b447842f828cb8cb57a4aa08704a5f0fdc3a2341d864",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb14060f585a8f1a98790b447842f828cb8cb57a4aa08704a5f0fdc3a2341d864",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
         "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       }
     },
     {
-      "label": "r5_open_wd_round_60s",
-      "tx_hash": "0xaa77cfb8d0f2f3de762480409a74405ed8bebc85f20b12ae741e4fe0e9f30fda",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xaa77cfb8d0f2f3de762480409a74405ed8bebc85f20b12ae741e4fe0e9f30fda",
+      "label": "deploy_dovetail_v2",
+      "tx_hash": "0x29b718facc0fb7496b970300a879d6f7f63caf03a9b0d50a21a0ddb663db9bb3",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x29b718facc0fb7496b970300a879d6f7f63caf03a9b0d50a21a0ddb663db9bb3",
       "expected_failure": false,
       "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
       "leader_execution_result": "SUCCESS",
       "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
       "votes": {
-        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
-      }
-    },
-    {
-      "label": "r5_register_H1_1000",
-      "tx_hash": "0xf710e35a56a0401b5e327775cf0cb2a18715a6a012517f17474dbe2eb5845e5d",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xf710e35a56a0401b5e327775cf0cb2a18715a6a012517f17474dbe2eb5845e5d",
-      "expected_failure": false,
-      "status_name": "FINALIZED",
-      "leader_execution_result": "SUCCESS",
-      "leader_error": null,
-      "votes": {
-        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
         "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
         "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      },
+      "contract_address": "0x864A09557aC7Fa5b8B7bEa56EA64CF089d1b9078"
+    },
+    {
+      "label": "r1_open_round",
+      "tx_hash": "0xcfa6012d937846b455ebd599f45e4821dbdcd387ccc0d653b59f074baa855b04",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xcfa6012d937846b455ebd599f45e4821dbdcd387ccc0d653b59f074baa855b04",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
       }
     },
     {
-      "label": "r5_register_A1_100",
-      "tx_hash": "0x0f5a37b0cc8bb3e8716e605f587428c611eda1b6af379b6a6bb9e7e53ad868fe",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0f5a37b0cc8bb3e8716e605f587428c611eda1b6af379b6a6bb9e7e53ad868fe",
+      "label": "r1_register_H1",
+      "tx_hash": "0x1b892d050f2a6e9ba9941c95203313ad0b4d4121b4bb6b1bbb8b8af2f5d4f249",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x1b892d050f2a6e9ba9941c95203313ad0b4d4121b4bb6b1bbb8b8af2f5d4f249",
       "expected_failure": false,
       "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
       "leader_execution_result": "SUCCESS",
       "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
       "votes": {
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r1_register_H2",
+      "tx_hash": "0x4debb4687e8af95909d9af269b51928c194553aa9c79dd6e814215a4f462e752",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x4debb4687e8af95909d9af269b51928c194553aa9c79dd6e814215a4f462e752",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
         "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      }
+    },
+    {
+      "label": "r1_register_H3",
+      "tx_hash": "0xac9c8d07b856a4713985dd349d57e06a3123f70d41d045764f110ce9f598d955",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xac9c8d07b856a4713985dd349d57e06a3123f70d41d045764f110ce9f598d955",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r1_guard_reject_unpinned_main_url",
+      "tx_hash": "0x587988f0973126cef28169f0b088fc43a417b8bb9fa56a955cafc231b14aee89",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x587988f0973126cef28169f0b088fc43a417b8bb9fa56a955cafc231b14aee89",
+      "expected_failure": true,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "ERROR",
+      "leader_error": "dossier_url must pin to a 40-hex commit SHA (branch refs forbidden)",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r1_guard_reject_encoded_traversal_url",
+      "tx_hash": "0x2b420908f67ce11130de5fdaa334aeda010cee8e0b039a8d56d5c65b8f233568",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2b420908f67ce11130de5fdaa334aeda010cee8e0b039a8d56d5c65b8f233568",
+      "expected_failure": true,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "ERROR",
+      "leader_error": "dossier_url contains forbidden encoded path characters",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r1_register_A1",
+      "tx_hash": "0x0880af066ecc32233474ca785436059214fb98af1bd7ed86a0a2ccb973537ce1",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0880af066ecc32233474ca785436059214fb98af1bd7ed86a0a2ccb973537ce1",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
         "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
       }
     },
     {
-      "label": "r5_expire_wd_round",
-      "tx_hash": "0x0bde606792e4d3bfc4b959aff1b6d6d45b36a01a5261aaecf1993937298aaca7",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0bde606792e4d3bfc4b959aff1b6d6d45b36a01a5261aaecf1993937298aaca7",
+      "label": "r1_register_A2",
+      "tx_hash": "0xb8fd71c28aa0a27e68467b466d325d6b06f78541a4196a1640ef5f3bd47e519d",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb8fd71c28aa0a27e68467b466d325d6b06f78541a4196a1640ef5f3bd47e519d",
       "expected_failure": false,
       "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
       "leader_execution_result": "SUCCESS",
       "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      }
+    },
+    {
+      "label": "r1_register_A3",
+      "tx_hash": "0x8ae37645988e7bd2b2adad127510c0a7e8209953d614ad790dfeaec6b3a96311",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x8ae37645988e7bd2b2adad127510c0a7e8209953d614ad790dfeaec6b3a96311",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r1_register_A4_rogue",
+      "tx_hash": "0x539b75060c9c623b47d3517e5d18e5333202384ee5192ab00e8286203bd9e760",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x539b75060c9c623b47d3517e5d18e5333202384ee5192ab00e8286203bd9e760",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r1_guard_reject_outsider_ranking",
+      "tx_hash": "0xdb7a20cd068f0950119b1ef39a4a3a47221485401968896c7dc01c5c7d7fe98b",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xdb7a20cd068f0950119b1ef39a4a3a47221485401968896c7dc01c5c7d7fe98b",
+      "expected_failure": true,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "ERROR",
+      "leader_error": "Only the host owner can submit host rankings",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r1_rank_H1",
+      "tx_hash": "0x6864bde0d761102b05f1a6cae5959f37c925344ca4216254c3293660f50087ed",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x6864bde0d761102b05f1a6cae5959f37c925344ca4216254c3293660f50087ed",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "r1_rank_H2",
+      "tx_hash": "0xb358dd8419eb5b7d7cabab78afd28af6bed9cbaf0beb969a522bb5e4c06d89d8",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb358dd8419eb5b7d7cabab78afd28af6bed9cbaf0beb969a522bb5e4c06d89d8",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r1_rank_H3",
+      "tx_hash": "0xa1968600100fef9b52dcdbe006d63ed443e88dc0b21364d4732be18cc623ee62",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa1968600100fef9b52dcdbe006d63ed443e88dc0b21364d4732be18cc623ee62",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r1_rank_A1",
+      "tx_hash": "0xa7b337276d2e44ea13a0dc80293c6162f5a2d75ee6460a64615db36cf89bc022",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa7b337276d2e44ea13a0dc80293c6162f5a2d75ee6460a64615db36cf89bc022",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r1_rank_A2",
+      "tx_hash": "0xe5797568e24042887907e0275a2217bac67717feb5d5ba142874adf2eb631d9a",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe5797568e24042887907e0275a2217bac67717feb5d5ba142874adf2eb631d9a",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r1_rank_A3",
+      "tx_hash": "0x6f99a64f854da6233d1be178d07aec66ed9a927c9d63d8f296c59e1b2b001336",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x6f99a64f854da6233d1be178d07aec66ed9a927c9d63d8f296c59e1b2b001336",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      }
+    },
+    {
+      "label": "r1_rank_A4",
+      "tx_hash": "0x21d8d3c03c600b423f9f3930748431d84425a0aaf19542c0716bdcd8a3228794",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x21d8d3c03c600b423f9f3930748431d84425a0aaf19542c0716bdcd8a3228794",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "r1_guard_reject_outsider_early_freeze",
+      "tx_hash": "0x4e352452156936d699c66092841d517b843ede1248792d50f915456a2bee4f82",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x4e352452156936d699c66092841d517b843ede1248792d50f915456a2bee4f82",
+      "expected_failure": true,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "ERROR",
+      "leader_error": "Only the round organizer can freeze before registration_deadline_ts",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "r1_freeze_round",
+      "tx_hash": "0x0e50dca69bca1e5b95f496f02be0e3f0039a8b74b4069a0d66bbbc3e8f793805",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0e50dca69bca1e5b95f496f02be0e3f0039a8b74b4069a0d66bbbc3e8f793805",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+      }
+    },
+    {
+      "label": "r1_eval_A1_H1",
+      "tx_hash": "0x773b1b1d13bfe9364228037172b4ae709c27bbfc6138061fd2be0d8f502c1ee8",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x773b1b1d13bfe9364228037172b4ae709c27bbfc6138061fd2be0d8f502c1ee8",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "disagree"
+      }
+    },
+    {
+      "label": "r1_eval_A1_H2",
+      "tx_hash": "0x2f59b158cb5531992ad5f52bb30a659b25b45bf48663092712f7c8e50dc360e6",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2f59b158cb5531992ad5f52bb30a659b25b45bf48663092712f7c8e50dc360e6",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      }
+    },
+    {
+      "label": "r1_eval_A1_H3",
+      "tx_hash": "0x41a1ac4c13b8cef77320cf9b714778623e11f36fa13d19e9cd534c697ed62f0d",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x41a1ac4c13b8cef77320cf9b714778623e11f36fa13d19e9cd534c697ed62f0d",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r1_eval_A2_H1",
+      "tx_hash": "0x469ebf2542cdb1f1d207b509461bb7570c18653f9a0bb83d81d1cfe3e244f97d",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x469ebf2542cdb1f1d207b509461bb7570c18653f9a0bb83d81d1cfe3e244f97d",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "disagree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "r1_eval_A2_H2",
+      "tx_hash": "0xd9e4fc384b50919b7a632708021fa64996884b8ccb5680337ea221dc8f52d085",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd9e4fc384b50919b7a632708021fa64996884b8ccb5680337ea221dc8f52d085",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "r1_eval_A2_H3",
+      "tx_hash": "0x99ce5bf27fafa11812ef8e19f6bae3a32544489c27b9902fb0224020bca35a33",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x99ce5bf27fafa11812ef8e19f6bae3a32544489c27b9902fb0224020bca35a33",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "r1_eval_A3_H1",
+      "tx_hash": "0xac677aca788a84d5cfc22af21078ca45b85bd0f3d94525d9054349075cb95688",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xac677aca788a84d5cfc22af21078ca45b85bd0f3d94525d9054349075cb95688",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+      }
+    },
+    {
+      "label": "r1_eval_A3_H2",
+      "tx_hash": "0xeb7c4680dec2570f2182f909d908712670d5437c58f80a679c2d3fa95222f4f0",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xeb7c4680dec2570f2182f909d908712670d5437c58f80a679c2d3fa95222f4f0",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      }
+    },
+    {
+      "label": "r1_eval_A3_H3",
+      "tx_hash": "0xa83c42dc6704fd77090cd7b6353c46b974687438304b2d53d990d5d786341758",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa83c42dc6704fd77090cd7b6353c46b974687438304b2d53d990d5d786341758",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "disagree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "disagree"
+      }
+    },
+    {
+      "label": "r1_eval_A4_H1",
+      "tx_hash": "0x5f0d1ccc79212e2dd40c0d76596f17f3182af791dc140d914481d50f0a68f8a4",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x5f0d1ccc79212e2dd40c0d76596f17f3182af791dc140d914481d50f0a68f8a4",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
       "votes": {
         "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "r1_eval_A4_H2",
+      "tx_hash": "0x5b1f26d1eef789c579b4528f495035fb8c9672ab3224901d72bebc39e223f924",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x5b1f26d1eef789c579b4528f495035fb8c9672ab3224901d72bebc39e223f924",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "r1_guard_reject_replay_finalized_pair",
+      "tx_hash": "0x202078c9a86c465c709e67381d7c679a583fb0080ad9ae1ab46589f129218c7d",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x202078c9a86c465c709e67381d7c679a583fb0080ad9ae1ab46589f129218c7d",
+      "expected_failure": true,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "ERROR",
+      "leader_error": "Pair (A1, H1) is already finalized as INELIGIBLE",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r1_compute_stable_matching",
+      "tx_hash": "0x28cf98dbf89fa648956d2e7a7aa0d13a5dae7d7503624311c34b20ca1bfb6b6b",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x28cf98dbf89fa648956d2e7a7aa0d13a5dae7d7503624311c34b20ca1bfb6b6b",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+      }
+    },
+    {
+      "label": "r2_open_round",
+      "tx_hash": "0x1896dbd42872676f621f1de339eb7ff912c17a7c724eb1065dda5e5e393a060a",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x1896dbd42872676f621f1de339eb7ff912c17a7c724eb1065dda5e5e393a060a",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree"
+      }
+    },
+    {
+      "label": "r2_register_H1_cap1",
+      "tx_hash": "0xd3c44d7d4982e945a759778443f5e4fb2f9c124d0dd18c62ff99adb13f49d2ab",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd3c44d7d4982e945a759778443f5e4fb2f9c124d0dd18c62ff99adb13f49d2ab",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree"
+      }
+    },
+    {
+      "label": "r2_register_H2_cap2",
+      "tx_hash": "0xa3f72c89f3c1cbaaa8e8778d43a251088d2e428e86729dea98c93f9176c7c286",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa3f72c89f3c1cbaaa8e8778d43a251088d2e428e86729dea98c93f9176c7c286",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "r2_register_A2",
+      "tx_hash": "0xb64e9355008354b6ca4b8af16ab78d9af49f87c36e7294f1b75ed4894438bf58",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb64e9355008354b6ca4b8af16ab78d9af49f87c36e7294f1b75ed4894438bf58",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      }
+    },
+    {
+      "label": "r2_register_A3",
+      "tx_hash": "0x94e6fbf63d8df3de7d89fbe4be7973608ac375752b993cd245395df00f0ede16",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x94e6fbf63d8df3de7d89fbe4be7973608ac375752b993cd245395df00f0ede16",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      }
+    },
+    {
+      "label": "r2_register_A4_rogue",
+      "tx_hash": "0x1a6d2e92175738e7515dece60351ddbb8ea372a16f3ea7352dd0ab85687d6b00",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x1a6d2e92175738e7515dece60351ddbb8ea372a16f3ea7352dd0ab85687d6b00",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+      }
+    },
+    {
+      "label": "r2_rank_H1",
+      "tx_hash": "0xdc5780fcb0206c919eab32b48de50cd81b4ea1e1b425ef38f60bf33a9974bef7",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xdc5780fcb0206c919eab32b48de50cd81b4ea1e1b425ef38f60bf33a9974bef7",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "label": "r2_rank_H2",
+      "tx_hash": "0x5e57ee294cab0b63cf3f6df2f6e31150ae6fcf62ac77211319da9cfe68221c32",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x5e57ee294cab0b63cf3f6df2f6e31150ae6fcf62ac77211319da9cfe68221c32",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r2_rank_A2",
+      "tx_hash": "0xf7f8ff30869a186a6d298704345fadd306507d2e29c342d601c43971038e04f4",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xf7f8ff30869a186a6d298704345fadd306507d2e29c342d601c43971038e04f4",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "label": "r2_rank_A3",
+      "tx_hash": "0x967c38b926aa9747df893abdc7b7b56b8e44ce1fb32878b040f9a3bd81581c24",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x967c38b926aa9747df893abdc7b7b56b8e44ce1fb32878b040f9a3bd81581c24",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r2_rank_A4",
+      "tx_hash": "0x9bd7fd92c29d8a707e7922e16dc3d18c52e169d0fdab70bf24aa51be13686b83",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x9bd7fd92c29d8a707e7922e16dc3d18c52e169d0fdab70bf24aa51be13686b83",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r2_freeze_round",
+      "tx_hash": "0x2084af39eb3513e6a9faa1489b1f9552f8630c8e3e6a1cab13d2216e17f5e3a3",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2084af39eb3513e6a9faa1489b1f9552f8630c8e3e6a1cab13d2216e17f5e3a3",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "r2_eval_A2_H1",
+      "tx_hash": "0x0d6bbb9b4e1223730cd9453312026668236e65029f1aaa53a86196cb9ab5f917",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0d6bbb9b4e1223730cd9453312026668236e65029f1aaa53a86196cb9ab5f917",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
         "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
         "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "r2_eval_A2_H2",
+      "tx_hash": "0x30e9616455d39dbaf96210f1292fe475693474baddda061efe99c43d3ac48634",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x30e9616455d39dbaf96210f1292fe475693474baddda061efe99c43d3ac48634",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "disagree"
+      }
+    },
+    {
+      "label": "r2_eval_A3_H1",
+      "tx_hash": "0x825122b3882598cc580e978e6e5f9de2650f61bf710ee5b0f3069e92bd3b7401",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x825122b3882598cc580e978e6e5f9de2650f61bf710ee5b0f3069e92bd3b7401",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      }
+    },
+    {
+      "label": "r2_eval_A3_H2",
+      "tx_hash": "0x0df0f9a71cbc4e2552706ca5b19528bddc997dd6c177f406acf96f0b72147709",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0df0f9a71cbc4e2552706ca5b19528bddc997dd6c177f406acf96f0b72147709",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "disagree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "disagree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r2_eval_A4_H2",
+      "tx_hash": "0x877e8bb03b9c9022bba367a3235569b6d42c0502cf854dff59875d0f638c7a87",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x877e8bb03b9c9022bba367a3235569b6d42c0502cf854dff59875d0f638c7a87",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r2_compute_stable_matching",
+      "tx_hash": "0xb13e102c3c953bbca71f1869bf0faa4cc0bcd5a54a170cc79bebbb06a7966920",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb13e102c3c953bbca71f1869bf0faa4cc0bcd5a54a170cc79bebbb06a7966920",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r3_open_round",
+      "tx_hash": "0x05283f2c3fb30d5db8ebcb5a8fd045c3fd3e3047cfcb0d58485c03cdeed03f87",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x05283f2c3fb30d5db8ebcb5a8fd045c3fd3e3047cfcb0d58485c03cdeed03f87",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "label": "r3_register_H1_cap2",
+      "tx_hash": "0x388dacfe54d12ff7cb55383e014bd9426f56bb68a8c83e91757fc38ce0713e51",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x388dacfe54d12ff7cb55383e014bd9426f56bb68a8c83e91757fc38ce0713e51",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "r3_register_H2_cap1",
+      "tx_hash": "0xad4641c50f1ac880224e9f1d04975e8a050b0e0f6e1e08d8d38d2b637d3560dc",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xad4641c50f1ac880224e9f1d04975e8a050b0e0f6e1e08d8d38d2b637d3560dc",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r3_register_A2",
+      "tx_hash": "0xe5701eb383d18b88592e3e14d70bf93bbff0412be8341fbdef22fee137129cd3",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe5701eb383d18b88592e3e14d70bf93bbff0412be8341fbdef22fee137129cd3",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r3_register_A4_rogue",
+      "tx_hash": "0xba29f49f6a8670a2ed324fc0a958814073196ad690367bffab85a212f23c8f95",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xba29f49f6a8670a2ed324fc0a958814073196ad690367bffab85a212f23c8f95",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      }
+    },
+    {
+      "label": "r3_rank_H1",
+      "tx_hash": "0xb2190663b2acc4583e3a76b04000bda8cb5ac9f40c32391111c1c6bb572dd840",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb2190663b2acc4583e3a76b04000bda8cb5ac9f40c32391111c1c6bb572dd840",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "label": "r3_rank_H2",
+      "tx_hash": "0x107d593754a7447069d8faa9d25781fffccdb671df26fef475ee35b881f88322",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x107d593754a7447069d8faa9d25781fffccdb671df26fef475ee35b881f88322",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      }
+    },
+    {
+      "label": "r3_rank_A2",
+      "tx_hash": "0xb76c9ddf9c55ac7a6445c541fb538e24f8ac986fe9324131101c82d925a00473",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb76c9ddf9c55ac7a6445c541fb538e24f8ac986fe9324131101c82d925a00473",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+      }
+    },
+    {
+      "label": "r3_rank_A4",
+      "tx_hash": "0x4e9103db3102e2576ed8c21eecd7c4c352adc8bcb7fe80845a7f9b85d664641a",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x4e9103db3102e2576ed8c21eecd7c4c352adc8bcb7fe80845a7f9b85d664641a",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r3_freeze_round",
+      "tx_hash": "0xd4b065e8e4f10ce98ef4a995e21b931060055c32d602fb3e034c5ae5b3e692f0",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd4b065e8e4f10ce98ef4a995e21b931060055c32d602fb3e034c5ae5b3e692f0",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "r3_eval_A2_H1",
+      "tx_hash": "0x600baec8ae9a7036535e0795cc9180dd085d29cb8cb94a308d85d3b285287a86",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x600baec8ae9a7036535e0795cc9180dd085d29cb8cb94a308d85d3b285287a86",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r3_eval_A4_H1_rogue",
+      "tx_hash": "0xf1a1ea2e6bc53b6e85ddb55b560d137f9268c3fee2a947465114768f04e233db",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xf1a1ea2e6bc53b6e85ddb55b560d137f9268c3fee2a947465114768f04e233db",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+      }
+    },
+    {
+      "label": "r3_compute_stable_matching",
+      "tx_hash": "0x81ec4099bef96d0345112aef6211fd77b3b80f1be95dd216c239bf3cc25b907d",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x81ec4099bef96d0345112aef6211fd77b3b80f1be95dd216c239bf3cc25b907d",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r4_open_round",
+      "tx_hash": "0xb2df2c94ea938a38238ab7623e9afee26265f4158c3e047babd4df8b1b331a44",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb2df2c94ea938a38238ab7623e9afee26265f4158c3e047babd4df8b1b331a44",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r4_register_H1",
+      "tx_hash": "0x6b842ee0ea88f0bdf93ec92120bfb1ea977995ddab7f768235de37be81390157",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x6b842ee0ea88f0bdf93ec92120bfb1ea977995ddab7f768235de37be81390157",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r4_register_H2",
+      "tx_hash": "0x78ee45400ae59b62a6cdac5561a77fb78a0053f14ed6254c372238662ac8602a",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x78ee45400ae59b62a6cdac5561a77fb78a0053f14ed6254c372238662ac8602a",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
         "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
         "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
       }
     },
     {
-      "label": "r5_withdraw_H1_1000",
-      "tx_hash": "0x022e9a21b516ca0c7db67000ae2f90f6842c2c6ba355552a8c82979d5b5435b6",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x022e9a21b516ca0c7db67000ae2f90f6842c2c6ba355552a8c82979d5b5435b6",
+      "label": "r4_expire_from_open",
+      "tx_hash": "0x0122e6c648e92100f2259e6df6f62df4225b23b5b98f80fcd8a809f1ef2dc0e1",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0122e6c648e92100f2259e6df6f62df4225b23b5b98f80fcd8a809f1ef2dc0e1",
       "expected_failure": false,
       "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
       "leader_execution_result": "SUCCESS",
       "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
       "votes": {
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
       }
     },
     {
-      "label": "r5_withdraw_A1_100",
-      "tx_hash": "0x911cef6eefc1627c4e032253eee8aac077d0a7e254619b93504f88a5f5d3f3d0",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x911cef6eefc1627c4e032253eee8aac077d0a7e254619b93504f88a5f5d3f3d0",
+      "label": "r5_open_round",
+      "tx_hash": "0xd9c49539f2afbaec8c2b4c60c76d8fc49c450f70670d51a3373a24126c37b85f",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd9c49539f2afbaec8c2b4c60c76d8fc49c450f70670d51a3373a24126c37b85f",
       "expected_failure": false,
       "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
       "leader_execution_result": "SUCCESS",
       "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "r5_register_H1",
+      "tx_hash": "0x2d3a6b105b83129fd0de814fefcce6b9c529625d0ecff17afb046b921a156044",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2d3a6b105b83129fd0de814fefcce6b9c529625d0ecff17afb046b921a156044",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
         "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
         "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
         "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
       }
     },
     {
-      "label": "r5_guard_reject_double_withdraw_A1",
-      "tx_hash": "0x9ab8c0dbaea8120da41447986c340fd9af8808f30c74d6c524242d9b14088a64",
-      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x9ab8c0dbaea8120da41447986c340fd9af8808f30c74d6c524242d9b14088a64",
+      "label": "r5_register_H2",
+      "tx_hash": "0x24388f16749d4ac7f8385b3f74e76ec94860474b6734b34e4200ed28e29c69d0",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x24388f16749d4ac7f8385b3f74e76ec94860474b6734b34e4200ed28e29c69d0",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+      }
+    },
+    {
+      "label": "r5_register_A1",
+      "tx_hash": "0x360b18c93d08a176a2b776d046785405b44afb3826f17111f0b713fa499d5e9f",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x360b18c93d08a176a2b776d046785405b44afb3826f17111f0b713fa499d5e9f",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r5_register_A404",
+      "tx_hash": "0xebd1f93fd52de27c9101fb54f12c89e469533c5fc3f9901bfe23095b1bca8d2e",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xebd1f93fd52de27c9101fb54f12c89e469533c5fc3f9901bfe23095b1bca8d2e",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "r5_rank_H1",
+      "tx_hash": "0x5027ff825e1723516beb05e27c049e0341f46a8dae1cac66d3de2990c793df42",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x5027ff825e1723516beb05e27c049e0341f46a8dae1cac66d3de2990c793df42",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r5_rank_H2",
+      "tx_hash": "0xa9b950ff9b4255f4c6ca3ba7ae7a44f91e0c95d48fa130757e12d83e2c360fe2",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa9b950ff9b4255f4c6ca3ba7ae7a44f91e0c95d48fa130757e12d83e2c360fe2",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r5_rank_A1",
+      "tx_hash": "0xbc3fa565a432abd9d5e386f5584347a6f7471e249773db9cead5d02dab40522a",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xbc3fa565a432abd9d5e386f5584347a6f7471e249773db9cead5d02dab40522a",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r4_guard_reject_registration_closed",
+      "tx_hash": "0xe10cc29f7f634ac0bdeff4b32c272c43c3990ce0a305f173ce61a5c12570ef8d",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe10cc29f7f634ac0bdeff4b32c272c43c3990ce0a305f173ce61a5c12570ef8d",
       "expected_failure": true,
       "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
       "leader_execution_result": "ERROR",
-      "leader_error": "No withdrawable balance available",
+      "leader_error": "Registration window has closed",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r5_guard_reject_ranking_after_reg_closed",
+      "tx_hash": "0x28a8726031745f69a80783516f94f7ddb713d66eeaebc1452e33a6dd2174ff63",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x28a8726031745f69a80783516f94f7ddb713d66eeaebc1452e33a6dd2174ff63",
+      "expected_failure": true,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "ERROR",
+      "leader_error": "Registration window has closed",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r5_expire_from_open",
+      "tx_hash": "0x2645e5362366cc4ccb801d2c0a37d635cd7f612421e38c5443090ebdfb2f4e06",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2645e5362366cc4ccb801d2c0a37d635cd7f612421e38c5443090ebdfb2f4e06",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle"
+      }
+    },
+    {
+      "label": "r6_open_round",
+      "tx_hash": "0xc3b1836423d1ddecfeb8c4b480e00751333c43d640938792a9b9eb60c393932b",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xc3b1836423d1ddecfeb8c4b480e00751333c43d640938792a9b9eb60c393932b",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
+      }
+    },
+    {
+      "label": "r6_register_H1",
+      "tx_hash": "0x27dc2bedab02fcc124ddaa43ce8719d2ab0e0f2e95a0bfb1b26994cef791640e",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x27dc2bedab02fcc124ddaa43ce8719d2ab0e0f2e95a0bfb1b26994cef791640e",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r6_register_H2",
+      "tx_hash": "0xfe6db237f1a0c48d4e995e4735593a50f5df4baa1b8f904307f02d8a1eb3c1f2",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xfe6db237f1a0c48d4e995e4735593a50f5df4baa1b8f904307f02d8a1eb3c1f2",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
+      }
+    },
+    {
+      "label": "r6_register_A1",
+      "tx_hash": "0xd4c66a18648ef71d525be64551eaab41d746c7f286c067fc41b24863ce8bcba3",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd4c66a18648ef71d525be64551eaab41d746c7f286c067fc41b24863ce8bcba3",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "label": "r6_register_A404",
+      "tx_hash": "0xf679fb4216fb6e3d876a7fad1ae67ef0ffa9de569109e76c0d9008c18a40c271",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xf679fb4216fb6e3d876a7fad1ae67ef0ffa9de569109e76c0d9008c18a40c271",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
       "votes": {
         "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
         "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r6_rank_H1",
+      "tx_hash": "0xf08a3d26c2c5f386a127960a4d2922f3e49190f7fa34fd71543115c9b7e7df29",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xf08a3d26c2c5f386a127960a4d2922f3e49190f7fa34fd71543115c9b7e7df29",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
         "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r6_rank_H2",
+      "tx_hash": "0x57beb4ae84e15e0619fa135592053da8d95ab55b6751863153f845035ae18a81",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x57beb4ae84e15e0619fa135592053da8d95ab55b6751863153f845035ae18a81",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
+      }
+    },
+    {
+      "label": "r6_rank_A1",
+      "tx_hash": "0x8f7be16bd872ae923ec14408ab6ed2d8c5ac085139a54c5849ace95959cd3c07",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x8f7be16bd872ae923ec14408ab6ed2d8c5ac085139a54c5849ace95959cd3c07",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "r6_rank_A404",
+      "tx_hash": "0xdd762012e8903a2fd5db9a2fbd58fc2dfdb48e27599be0b817239ac1b53b23c8",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xdd762012e8903a2fd5db9a2fbd58fc2dfdb48e27599be0b817239ac1b53b23c8",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r6_freeze_round",
+      "tx_hash": "0xba44c6082e0fab52a2f42f4761078e7c900016511e9699bd3b9ca1f3d135009e",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xba44c6082e0fab52a2f42f4761078e7c900016511e9699bd3b9ca1f3d135009e",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "r6_guard_reject_premature_expire_evaluating",
+      "tx_hash": "0xb8ba6a4b26ddcfeb94778189aeb34886209492208fb03ed797b7923cbe27cc6a",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb8ba6a4b26ddcfeb94778189aeb34886209492208fb03ed797b7923cbe27cc6a",
+      "expected_failure": true,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "ERROR",
+      "leader_error": "EVALUATING round cannot expire before expiry_unlock_ts",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "label": "r6_eval_A404_H1_permanent_404",
+      "tx_hash": "0x8b32928bd374ffe6902c1c3f9b245ce34d6b636b71b15f5b1c0692933f6dc564",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x8b32928bd374ffe6902c1c3f9b245ce34d6b636b71b15f5b1c0692933f6dc564",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "r6_eval_A1_H2",
+      "tx_hash": "0x170066b1e894da5740ae8d2f9a8267ca7f265cfcae19a1b2cb29965c8ce955d7",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x170066b1e894da5740ae8d2f9a8267ca7f265cfcae19a1b2cb29965c8ce955d7",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 1,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "r6_compute_stable_matching",
+      "tx_hash": "0x093c5863ea652d2aeae543e266656c82e8043742ca24c27460d871786dda7afd",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x093c5863ea652d2aeae543e266656c82e8043742ca24c27460d871786dda7afd",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "r6_withdraw_A1_550_matched",
+      "tx_hash": "0x285243077e3fb4af32bf6aadceef2294571ea8f96b2a5014a0d6ef5faf816416",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x285243077e3fb4af32bf6aadceef2294571ea8f96b2a5014a0d6ef5faf816416",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 1,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "r6_withdraw_H1_500_unfilled",
+      "tx_hash": "0xea2f11dedc462739969bc2c1a76dd8d08a803854c36258f015756e99efd2e3d0",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xea2f11dedc462739969bc2c1a76dd8d08a803854c36258f015756e99efd2e3d0",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 1,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r6_withdraw_organizer_50_slash",
+      "tx_hash": "0x5ada55e9f352ec8d57e32dba7e15810f0faeec10d1c495dc9afe680e60708aaf",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x5ada55e9f352ec8d57e32dba7e15810f0faeec10d1c495dc9afe680e60708aaf",
+      "expected_failure": false,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 1,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "r6_guard_reject_slashed_A404_withdraw",
+      "tx_hash": "0xb7b3ab7ebe1aecb5f375b58bf20ba3e355d904d2c36791473be7c9c52af8d72b",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb7b3ab7ebe1aecb5f375b58bf20ba3e355d904d2c36791473be7c9c52af8d72b",
+      "expected_failure": true,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "ERROR",
+      "leader_error": "No withdrawable balance available",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      }
+    },
+    {
+      "label": "r6_guard_reject_double_withdraw_A1",
+      "tx_hash": "0x90e93eef59cfcefec36b1bd4ee6010b2b39e3ea036c16c9a23eac0d97188ba7e",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x90e93eef59cfcefec36b1bd4ee6010b2b39e3ea036c16c9a23eac0d97188ba7e",
+      "expected_failure": true,
+      "status_name": "FINALIZED",
+      "outcome": "ACCEPTED",
+      "leader_execution_result": "ERROR",
+      "leader_error": "No withdrawable balance available",
+      "eq_outputs_count": 0,
+      "pending_transactions_count": 0,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       }
     }
   ]

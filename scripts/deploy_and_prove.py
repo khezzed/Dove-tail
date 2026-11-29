@@ -199,21 +199,22 @@ def _get_fees(
     use_write_est: bool = False,
 ) -> dict:
     if use_write_est and address and fn_name:
-        est = _send_with_retry(
-            lambda: client.estimate_transaction_fees_for_write(
+        try:
+            est = client.estimate_transaction_fees_for_write(
                 address=address,
                 function_name=fn_name,
                 args=args or [],
                 value=value,
                 leader_only=False,
             )
-        )
-    else:
-        est = _send_with_retry(lambda: client.estimate_transaction_fees())
-    fees = {"distribution": est["distribution"], "feeValue": est["feeValue"]}
-    if est.get("messageAllocations") is not None:
-        fees["messageAllocations"] = est["messageAllocations"]
-    return fees
+            fees = {"distribution": est["distribution"], "feeValue": est["feeValue"]}
+            if est.get("messageAllocations") is not None:
+                fees["messageAllocations"] = est["messageAllocations"]
+            return fees
+        except Exception as err:
+            _log(f"  [fee-fallback] write fee estimate unavailable ({err}); using standard estimate_transaction_fees()")
+    est = _send_with_retry(lambda: client.estimate_transaction_fees())
+    return {"distribution": est["distribution"], "feeValue": est["feeValue"]}
 
 
 def _wait_finalized(client, tx_hash):
@@ -531,14 +532,14 @@ def main() -> None:
     assert bal_r1_before == 3400
 
     # Live MATCHED withdrawals for all credited participants in Round 1
-    for label, cl in [
-        ("r1_withdraw_A1", app1_client),
-        ("r1_withdraw_A2", app2_client),
-        ("r1_withdraw_A3", app3_client),
-        ("r1_withdraw_H1", host1_client),
-        ("r1_withdraw_organizer_slash_100", organizer_client),
+    for label, cl, acct in [
+        ("r1_withdraw_A1", app1_client, app1_acct),
+        ("r1_withdraw_A2", app2_client, app2_acct),
+        ("r1_withdraw_A3", app3_client, app3_acct),
+        ("r1_withdraw_H1", host1_client, host1_acct),
+        ("r1_withdraw_organizer_slash_100", organizer_client, organizer_acct),
     ]:
-        bal_w = _read(organizer_client, dovetail_addr, "get_withdrawable_balance", [cl.account.address])
+        bal_w = _read(organizer_client, dovetail_addr, "get_withdrawable_balance", [acct.address])
         if bal_w > 0:
             _write(cl, dovetail_addr, "withdraw", [], f"{label}_{bal_w}wei", records, use_write_est=True)
 
