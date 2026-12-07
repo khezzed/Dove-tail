@@ -1123,11 +1123,13 @@ class Dovetail(gl.contract.Contract):
 
         all_finalized = True
         eligible_pairs: set[tuple[str, str]] = set()
+        app_total_mutual_counts: dict[str, int] = {}
         app_eval_counts: dict[str, int] = {}
         app_elig_counts: dict[str, int] = {}
 
         for pair in mutual_pairs:
             aid, hid = pair[0], pair[1]
+            app_total_mutual_counts[aid] = app_total_mutual_counts.get(aid, 0) + 1
             prec = self.pairs[self._pair_key(rid, aid, hid)]
             if not prec.finalized:
                 all_finalized = False
@@ -1194,9 +1196,14 @@ class Dovetail(gl.contract.Contract):
                 payout = bond + int(rec.stipend_per_slot_wei)
                 self._credit_withdrawable(arec.owner, payout)
                 total_credited += payout
-            elif app_eval_counts.get(aid, 0) > 0 and app_elig_counts.get(aid, 0) == 0:
-                # Zero eligible pairs across evaluated submissions (spam/injection/404):
+            elif (
+                app_total_mutual_counts.get(aid, 0) > 0
+                and app_eval_counts.get(aid, 0) == app_total_mutual_counts.get(aid, 0)
+                and app_elig_counts.get(aid, 0) == 0
+            ):
+                # Zero eligible pairs across ALL mutually ranked pairs (every pair finalized):
                 # slash bond to round organizer to deter consensus griefing.
+                # Incomplete evaluations past eval_deadline_ts never trigger a slash.
                 self._credit_withdrawable(rec.organizer, bond)
                 slashed_total += bond
                 total_credited += bond

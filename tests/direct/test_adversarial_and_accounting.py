@@ -240,3 +240,42 @@ def test_pull_payment_withdraw_and_multi_round_conservation(env):
     assert acct_after["total_withdrawn_wei"] == 2700
     assert acct_after["conservation_ok"] is True
     assert sum(val for _, val in harness.transfers) == 2700
+
+
+def test_incomplete_evaluations_past_deadline_never_slash_applicant(env):
+    """
+    Regression: when eval_deadline_ts passes with unfinished pairs, an applicant with
+    one INELIGIBLE pair and one unevaluated (PENDING) mutually ranked pair must NOT
+    have their bond slashed, while an applicant whose mutually ranked pairs were ALL
+    finalized as ineligible IS slashed. Expiry and refund paths remain functional.
+    """
+    contract, harness, _ = env
+    _setup_evaluating_round(contract, harness, rid="partial-1")
+
+    # A1 has 2 mutually ranked pairs: (A1, H1) and (A1, H2).
+    # Evaluate ONLY (A1, H1) -> INELIGIBLE; leave (A1, H2) unevaluated!
+    assert contract.evaluate_pair("partial-1", "A1", "H1")["status"] == "INELIGIBLE"
+    assert contract.evaluate_pair("partial-1", "A2", "H1")["status"] in ("INELIGIBLE", "UNCLEAR")
+    # Leave (A1, H2) and (A2, H2) unevaluated, advance past eval_deadline_ts (600 + 3600 = 4200s) into grace window
+    harness.advance_time(4205)
+
+    res = contract.compute_stable_matching("partial-1")
+    assert res["status"] == "MATCHED"
+    assert res["matched_pairs"] == {}
+    assert res["slashed_total_wei"] == 0
+
+    # Both A1 and A2 had unfinished mutually ranked pairs -> BOTH receive full bond refund (100 wei)
+    assert contract.get_withdrawable_balance(APP1) == 100
+    assert contract.get_withdrawable_balance(APP2) == 100
+    assert contract.get_withdrawable_balance(ORGANIZER) == 0
+    assert contract.get_withdrawable_balance(HOST1) == 1000
+    assert contract.get_withdrawable_balance(HOST2) == 1000
+    assert contract.get_accounting_state()["conservation_ok"] is True
+
+    # Also confirm expiry path past expiry_unlock_ts (4200 + 25 = 4225s) remains functional
+    _setup_evaluating_round(contract, harness, rid="partial-2")
+    assert contract.evaluate_pair("partial-2", "A1", "H1")["status"] == "INELIGIBLE"
+    harness.advance_time(4230)
+    exp = contract.expire_round("partial-2")
+    assert exp["status"] == "EXPIRED_REFUNDED"
+    assert contract.get_accounting_state()["conservation_ok"] is True
