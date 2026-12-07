@@ -127,9 +127,11 @@ def main() -> None:
     records.append({"label": "deploy_dovetail_v2", "tx_hash": dep_hex, "explorer_url": f"{EXPLORER_BASE}/transactions/{dep_hex}", "contract_address": addr, "votes": cd.get("votes") or {}})
     _log(f"  DEPLOYED -> {addr} | tx={dep_hex}")
 
-    code_resp = requests.post(
-        ENDPOINT, json={"jsonrpc": "2.0", "id": 1, "method": "gen_getContractCode", "params": [addr]}, timeout=20
-    ).json()
+    code_resp = _retry(
+        lambda: requests.post(
+            ENDPOINT, json={"jsonrpc": "2.0", "id": 1, "method": "gen_getContractCode", "params": [addr]}, timeout=20
+        ).json()
+    )
     onchain = base64.b64decode(code_resp["result"])
     if onchain != raw_bytes:
         raise RuntimeError("On-chain code parity mismatch!")

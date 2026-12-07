@@ -2575,5 +2575,20 @@
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       }
     }
-  ]
+  ],
+  "v2_incomplete_eval_fix": {
+    "generated_at_utc": "2026-12-07T20:38:23.698065+00:00",
+    "deployed_commit_sha": "1cd438a84dd600a600d5e7f7f5ed1241d5d4d51d",
+    "dovetail_address": "0x5C5C907b94F4430E0ba66337dEBDD66303DeF199",
+    "deploy_tx_hash": "0x314b63e90806824d9bb41586205ba68f9b8637e24ce2402c061ccf5a2ba2733b",
+    "deploy_explorer_url": "https://explorer-studio.genlayer.com/transactions/0x314b63e90806824d9bb41586205ba68f9b8637e24ce2402c061ccf5a2ba2733b",
+    "code_parity": {
+      "file": "contracts/dovetail.py",
+      "address": "0x5C5C907b94F4430E0ba66337dEBDD66303DeF199",
+      "bytes": 54573,
+      "onchain_sha256": "57e1f455b3ebb8aa890dbab2d284e68ee2be1f2c9e0955e251758bf50c405383",
+      "exact_match": true
+    },
+    "unit_regression_tests": "20/20 passed (including test_incomplete_evaluations_past_deadline_never_slash_applicant)"
+  }
 }
